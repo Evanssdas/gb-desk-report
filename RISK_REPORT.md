@@ -1,13 +1,13 @@
 # Daily Risk Report
-_Generated 2026-11-28 - GB day-ahead power. Auto-updated daily._
+_Generated 2026-11-29 - GB day-ahead power. Auto-updated daily._
 
 ## Market conditions
 
 | metric | value |
 |---|---|
-| spot (last daily peak) | £285.52/MWh |
-| 30-day daily volatility | **22.2%** |
-| 90-day daily volatility | 20.9% |
+| spot (last daily peak) | £220.72/MWh |
+| 30-day daily volatility | **22.6%** |
+| 90-day daily volatility | 21.1% |
 | 90-day range | £118 - £498/MWh |
 | worst single-day move (90d) | -44.0% |
 
@@ -20,10 +20,10 @@ VaR = position value x daily volatility x z. Using the 30-day volatility.
 
 | position | side | volume (MWh) | value (£) | VaR 95% (£) | VaR 99% (£) |
 |---|---|---|---|---|---|
-| GB power DA (reference) | long | 100 | 28,552 | 10,460 | 14,770 |
-| **PORTFOLIO** | | | **28,552** | **10,460** | **14,770** |
+| GB power DA (reference) | long | 100 | 22,072 | 8,222 | 11,611 |
+| **PORTFOLIO** | | | **22,072** | **8,222** | **11,611** |
 
-Interpretation: on roughly 1 day in 20, a loss of at least **£10,460** would be expected.
+Interpretation: on roughly 1 day in 20, a loss of at least **£8,222** would be expected.
 
 ## Stress tests
 
@@ -31,12 +31,12 @@ Deterministic shocks. Unlike VaR, these carry no probability - they size the sce
 
 | price shock | portfolio P&L (£) |
 |---|---|
-| -50% | -14,276 |
-| -20% | -5,710 |
-| -10% | -2,855 |
-| +10% | +2,855 |
-| +20% | +5,710 |
-| +50% | +14,276 |
+| -50% | -11,036 |
+| -20% | -4,414 |
+| -10% | -2,207 |
+| +10% | +2,207 |
+| +20% | +4,414 |
+| +50% | +11,036 |
 
 Note: the worst single day in the last 90 was **-44.0%**, so the larger shocks above are not hypothetical.
 
@@ -45,13 +45,13 @@ Note: the worst single day in the last 90 was **-44.0%**, so the larger shocks a
 | limit | set | current | status |
 |---|---|---|---|
 | max single position | 20,000 MWh | 100 MWh | OK |
-| max portfolio VaR (95%) | £15,000 | £10,460 | OK |
+| max portfolio VaR (95%) | £15,000 | £8,222 | OK |
 
 ## Position sizing at current volatility
 
-At **22.2%** daily volatility and a £15,000 VaR limit, the largest permissible position is:
+At **22.6%** daily volatility and a £15,000 VaR limit, the largest permissible position is:
 
-### **143 MWh**
+### **182 MWh**
 
 Volatility dictates size. When volatility rises, the permissible position falls, even if conviction does not.
 
