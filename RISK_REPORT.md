@@ -1,11 +1,11 @@
 # Daily Risk Report
-_Generated 2026-12-06 - GB day-ahead power. Auto-updated daily._
+_Generated 2026-12-07 - GB day-ahead power. Auto-updated daily._
 
 ## Market conditions
 
 | metric | value |
 |---|---|
-| spot (last daily peak) | £235.14/MWh |
+| spot (last daily peak) | £240.23/MWh |
 | 30-day daily volatility | **25.0%** |
 | 90-day daily volatility | 21.9% |
 | 90-day range | £118 - £498/MWh |
@@ -20,10 +20,10 @@ VaR = position value x daily volatility x z. Using the 30-day volatility.
 
 | position | side | volume (MWh) | value (£) | VaR 95% (£) | VaR 99% (£) |
 |---|---|---|---|---|---|
-| GB power DA (reference) | long | 100 | 23,514 | 9,711 | 13,713 |
-| **PORTFOLIO** | | | **23,514** | **9,711** | **13,713** |
+| GB power DA (reference) | long | 100 | 24,023 | 9,921 | 14,010 |
+| **PORTFOLIO** | | | **24,023** | **9,921** | **14,010** |
 
-Interpretation: on roughly 1 day in 20, a loss of at least **£9,711** would be expected.
+Interpretation: on roughly 1 day in 20, a loss of at least **£9,921** would be expected.
 
 ## Stress tests
 
@@ -31,12 +31,12 @@ Deterministic shocks. Unlike VaR, these carry no probability - they size the sce
 
 | price shock | portfolio P&L (£) |
 |---|---|
-| -50% | -11,757 |
-| -20% | -4,703 |
-| -10% | -2,351 |
-| +10% | +2,351 |
-| +20% | +4,703 |
-| +50% | +11,757 |
+| -50% | -12,012 |
+| -20% | -4,805 |
+| -10% | -2,402 |
+| +10% | +2,402 |
+| +20% | +4,805 |
+| +50% | +12,012 |
 
 Note: the worst single day in the last 90 was **-44.0%**, so the larger shocks above are not hypothetical.
 
@@ -45,13 +45,13 @@ Note: the worst single day in the last 90 was **-44.0%**, so the larger shocks a
 | limit | set | current | status |
 |---|---|---|---|
 | max single position | 20,000 MWh | 100 MWh | OK |
-| max portfolio VaR (95%) | £15,000 | £9,711 | OK |
+| max portfolio VaR (95%) | £15,000 | £9,921 | OK |
 
 ## Position sizing at current volatility
 
 At **25.0%** daily volatility and a £15,000 VaR limit, the largest permissible position is:
 
-### **154 MWh**
+### **151 MWh**
 
 Volatility dictates size. When volatility rises, the permissible position falls, even if conviction does not.
 
