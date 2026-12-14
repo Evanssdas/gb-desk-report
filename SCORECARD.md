@@ -1,22 +1,22 @@
 # Performance Scorecard
-_Auto-generated 2026-12-13. Live, forward, out-of-sample. Not a backtest._
+_Auto-generated 2026-12-14. Live, forward, out-of-sample. Not a backtest._
 
 > Two scorecards below, kept separate on purpose. **Accuracy** asks whether the forecast is right. **Signal performance** asks whether acting on it makes money after costs. These are different questions, and a model can pass the first while failing the second.
 
 ## A. Forecast accuracy (price model)
 
-Graded days: **138**
+Graded days: **139**
 
 | model / benchmark | MAE (£/MWh) | RMSE (£/MWh) |
 |---|---|---|
-| **Model** | 75.61 | 88.15 |
-| Benchmark: yesterday's price | 24.91 | 39.58 |
-| Benchmark: 7-day average | 26.02 | 41.09 |
-| Benchmark: same day last week | 34.52 | 56.14 |
+| **Model** | 75.33 | 87.89 |
+| Benchmark: yesterday's price | 24.79 | 39.44 |
+| Benchmark: 7-day average | 26.15 | 41.12 |
+| Benchmark: same day last week | 34.76 | 56.24 |
 
-**Directional accuracy:** 51% (did we call up/down correctly vs yesterday, over 138 days)
+**Directional accuracy:** 50% (did we call up/down correctly vs yesterday, over 139 days)
 
-**Bias:** -75.51 £/MWh (under-forecasting)
+**Bias:** -75.23 £/MWh (under-forecasting)
 
 **Verdict:** the model does NOT beat the persistence benchmark on MAE.
 
@@ -40,7 +40,7 @@ _The model currently does **not** use gas as a feature. The pipeline logs TTF da
 | window | overlapping days | TTF-vs-price change correlation |
 |---|---:|---:|
 | 30 days | 29 | **-0.13** |
-| 90 days | 71 | **-0.09** |
+| 90 days | 70 | **-0.09** |
 
 ### NO ACTION: correlation is -0.09.
 
