@@ -147,3 +147,4 @@ date_made,target_date,forecast,market,spread,lean,settled,signal_pnl,daily_vol_p
 2026-12-16,2026-12-17,132.7,159.82,-27.12,SHORT,,,18.2,4792.0,313.0,ok
 2026-12-17,2026-12-18,125.8,177.73,-51.93,SHORT,,,18.1,5303.0,283.0,ok
 2026-12-18,2026-12-19,,,,,,,17.7,4862.0,308.0,spread skipped: RuntimeError
+2026-12-19,2026-12-20,,,,,,,17.1,4670.0,321.0,spread skipped: RuntimeError
