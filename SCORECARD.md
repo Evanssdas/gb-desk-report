@@ -5,18 +5,18 @@ _Auto-generated 2026-12-19. Live, forward, out-of-sample. Not a backtest._
 
 ## A. Forecast accuracy (price model)
 
-Graded days: **143**
+Graded days: **144**
 
 | model / benchmark | MAE (£/MWh) | RMSE (£/MWh) |
 |---|---|---|
-| **Model** | 74.08 | 86.82 |
-| Benchmark: yesterday's price | 24.44 | 38.95 |
-| Benchmark: 7-day average | 26.07 | 40.85 |
-| Benchmark: same day last week | 35.76 | 57.86 |
+| **Model** | 73.84 | 86.59 |
+| Benchmark: yesterday's price | 24.27 | 38.81 |
+| Benchmark: 7-day average | 25.91 | 40.71 |
+| Benchmark: same day last week | 35.63 | 57.68 |
 
-**Directional accuracy:** 50% (did we call up/down correctly vs yesterday, over 143 days)
+**Directional accuracy:** 51% (did we call up/down correctly vs yesterday, over 144 days)
 
-**Bias:** -73.98 £/MWh (under-forecasting)
+**Bias:** -73.74 £/MWh (under-forecasting)
 
 **Verdict:** the model does NOT beat the persistence benchmark on MAE.
 
